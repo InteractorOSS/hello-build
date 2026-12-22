@@ -1,0 +1,9 @@
+{
+  "name": "hello-build",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny sample app for trying Interactor Build for Jira.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
