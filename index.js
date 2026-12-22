@@ -8,4 +8,7 @@ function goodMorning(name) {
 function goodbye(name) {
   return `Goodbye, ${name}`;
 }
-module.exports = { greeting, goodMorning, goodbye };
+function goodNight(name) {
+  return `Good night, ${name}`;
+}
+module.exports = { greeting, goodMorning, goodbye, goodNight };
