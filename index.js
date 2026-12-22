@@ -2,4 +2,7 @@
 function greeting(name) {
   return `Hello, ${name}`;
 }
-module.exports = { greeting };
+function goodMorning(name) {
+  return `Good morning, ${name}`;
+}
+module.exports = { greeting, goodMorning };
